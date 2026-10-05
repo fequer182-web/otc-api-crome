@@ -1,0 +1,167 @@
+{
+  "actions": {
+    "attackRva": 6100944,
+    "autoWalkRva": 6240800,
+    "chaseModeRva": 0,
+    "followRva": 0,
+    "gameRva": 26579744,
+    "getTileRva": 7304064,
+    "lookRva": 6094720,
+    "mapRva": 26581680,
+    "moveRva": 6095312,
+    "talkChannelRva": 6102656,
+    "topUseRva": 8321536,
+    "useRva": 6096288,
+    "useWithRva": 6097728
+  },
+  "buildId": "pe-a6b7516c-6a8eddb3-01ba3000-0121a200-014c",
+  "capacityScale": 1,
+  "chain": [
+    {
+      "deref": false,
+      "offset": 26579744
+    },
+    {
+      "deref": true,
+      "offset": 0
+    },
+    {
+      "deref": false,
+      "offset": 1600
+    }
+  ],
+  "containers": {
+    "capacityOffset": 16,
+    "capacitySize": 4,
+    "chain": [
+      {
+        "deref": false,
+        "offset": 26579764
+      }
+    ],
+    "collection": "map",
+    "dequeBlockSize": 4,
+    "idOffset": 12,
+    "idSize": 4,
+    "itemCountOffset": 52,
+    "itemIdOffset": 48,
+    "itemPtrSize": 4,
+    "itemsKind": "deque",
+    "itemsOffset": 68,
+    "listKeyOffset": 8,
+    "listNextOffset": 0,
+    "listPrevOffset": 4,
+    "listPtrOffset": 12,
+    "mapHeadOffset": 0,
+    "mapNodeIsnilOffset": 13,
+    "mapNodeKeyOffset": 16,
+    "mapNodeLeftOffset": 0,
+    "mapNodeParentOffset": 4,
+    "mapNodePtrOffset": 20,
+    "mapNodeRightOffset": 8,
+    "mapSizeOffset": 4,
+    "maxCount": 16,
+    "nameKind": "msvc",
+    "nameOffset": 24,
+    "ptrSize": 4,
+    "umapHeadOffset": 0,
+    "umapSizeOffset": 4
+  },
+  "creatures": {
+    "chain": [
+      {
+        "deref": false,
+        "offset": 26581808
+      }
+    ],
+    "collection": "map",
+    "creaturePtrSize": 4,
+    "hppercOffset": 76,
+    "hppercSize": 1,
+    "idOffset": 44,
+    "idSize": 4,
+    "kindMode": "idRange",
+    "listKeyOffset": 0,
+    "listNextOffset": 0,
+    "listPrevOffset": 4,
+    "listPtrOffset": 0,
+    "mapHeadOffset": 0,
+    "mapNodeIsnilOffset": 13,
+    "mapNodeKeyOffset": 16,
+    "mapNodeLeftOffset": 0,
+    "mapNodeParentOffset": 4,
+    "mapNodePtrOffset": 20,
+    "mapNodeRightOffset": 8,
+    "mapSizeOffset": 4,
+    "maxCount": 256,
+    "nameKind": "msvc",
+    "nameOffset": 52,
+    "positionLayout": "int32",
+    "positionOffset": 12,
+    "ptrSize": 4,
+    "umapHeadOffset": 0,
+    "umapSizeOffset": 4
+  },
+  "experienceType": "uint64",
+  "fields": {
+    "experience": 128,
+    "freeCapacity": 32,
+    "health": 0,
+    "level": 136,
+    "levelPercent": 144,
+    "mana": 152,
+    "maxHealth": 8,
+    "maxMana": 160
+  },
+  "inventory": {
+    "arrayOffset": -376,
+    "itemCountOffset": 52,
+    "itemIdOffset": 48,
+    "ptrSize": 4,
+    "slotsArePointers": true
+  },
+  "map": {
+    "blockSize": 32,
+    "chain": [
+      {
+        "deref": false,
+        "offset": 26581680
+      }
+    ],
+    "collection": "map-blocks",
+    "floors": 16,
+    "indexOrder": "xy",
+    "itemCountOffset": 52,
+    "itemIdOffset": 48,
+    "itemPtrSize": 4,
+    "keyOrder": "otc",
+    "listKeyOffset": 16,
+    "listNextOffset": 0,
+    "listPrevOffset": 4,
+    "mapHeadOffset": 0,
+    "mapNodeIsnilOffset": 13,
+    "mapNodeKeyOffset": 16,
+    "mapNodeLeftOffset": 0,
+    "mapNodeParentOffset": 4,
+    "mapNodeRightOffset": 8,
+    "mapRva": 26581680,
+    "mapSizeOffset": 4,
+    "maxZ": 15,
+    "ptrSize": 4,
+    "radius": 8,
+    "thingsKind": "vector",
+    "thingsOffset": 36,
+    "tileArrayOffset": 20,
+    "tileBlocksOffset": 0,
+    "tilePtrSize": 4,
+    "tilesVector": false,
+    "umapHeadOffset": 0,
+    "umapSizeOffset": 4,
+    "umapStride": 8
+  },
+  "positionLayout": "int32",
+  "positionOffset": -1588,
+  "statType": "double",
+  "statesOffset": -136,
+  "version": 1
+}

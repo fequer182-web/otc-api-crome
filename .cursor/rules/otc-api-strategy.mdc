@@ -1,0 +1,16 @@
+---
+description: Carrega a skill otc-api-strategy em todo chat deste repo
+alwaysApply: true
+---
+
+# Skill obrigatória
+
+Antes de planejar ou escrever código, ler e seguir:
+
+`.cursor/skills/otc-api-strategy/SKILL.md`
+
+Não negociar Wire/XTEA, app Electron de produto, healer ou cavebot neste repositório. Não copiar `new-poc`. Etapa 1 (P0–P5) fechada; daqui pra frente uma feature de cada vez (campo na pipe ou ação que o jogo obedece).
+
+QUALQUER MUDANÇA QUE FOR FEITA NO CODIGO NAO PODE QUEBRAR OQUE JA EXISTE E FUNCIONA EM OUTROS SERVIDORES (KarmaOT_GL e qualquer `buildId` já verde). Cliente novo = JSON novo, não `if` no C++. Estudar o miss antes de patch; fallback só aditivo; revalidar Karma ao vivo.
+
+Build sempre em `build/Release/` (Win32) ou `build-x64/Release/`. DLL em uso: matar o processo do jogo que carregou `OTCApi.dll`, rebuildar no mesmo diretório. Nunca `OutDir=ReleaseNew*`.

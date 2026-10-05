@@ -1,0 +1,4 @@
+interface:
+  display_name: "OTC API Strategy"
+  short_description: "Guardrails for safe OTC API feature work"
+  default_prompt: "Use $otc-api-strategy to implement a compatible otc-api feature."

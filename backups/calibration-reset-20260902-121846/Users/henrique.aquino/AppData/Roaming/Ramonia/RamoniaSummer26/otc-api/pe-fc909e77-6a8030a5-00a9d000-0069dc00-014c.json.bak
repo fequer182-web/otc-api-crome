@@ -1,0 +1,37 @@
+{
+  "buildId": "pe-fc909e77-6a8030a5-00a9d000-0069dc00-014c",
+  "capacityScale": 100,
+  "chain": [
+    {
+      "deref": false,
+      "offset": 10651984
+    },
+    {
+      "deref": true,
+      "offset": 0
+    },
+    {
+      "deref": false,
+      "offset": 1152
+    }
+  ],
+  "fields": {
+    "experience": 32,
+    "freeCapacity": 16,
+    "health": 0,
+    "level": 40,
+    "levelPercent": 48,
+    "magicLevel": 72,
+    "mana": 56,
+    "maxHealth": 8,
+    "maxMana": 64,
+    "soul": 96,
+    "totalCapacity": 24
+  },
+  "positionIndirect": true,
+  "positionInnerOffset": 108,
+  "positionLayout": "packed16",
+  "positionOffset": -52,
+  "statType": "double",
+  "version": 1
+}
